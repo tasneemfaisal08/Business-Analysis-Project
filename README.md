@@ -14,9 +14,9 @@ dataset link : https://www.kaggle.com/datasets/gregorut/videogamesales
 
 2. How have sales trends evolved across different years?
 
-Observation: Global sales peaked during the mid-2000s (especially 2006–2009), then declined after 2010.
+    - Observation: Global sales peaked during the mid-2000s (especially 2006–2009), then declined after 2010.
 
-Conclusion: The golden era of video game sales was the mid-2000s. Sales have slowed down in the 2010s, likely due to market saturation and the rise of digital distribution not fully captured in this dataset.
+    - Conclusion: The golden era of video game sales was the mid-2000s. Sales have slowed down in the 2010s, likely due to market saturation and the rise of digital distribution not fully captured in this dataset.
 
 
 3. Which platforms dominate in terms of sales?
