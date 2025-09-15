@@ -7,9 +7,9 @@ dataset link : https://www.kaggle.com/datasets/gregorut/videogamesales
 # Conclusions from Video Game Sales Dataset:  
 1. Which game genres generate the highest global sales?
 
-Observation: Action and Sports genres dominate total global sales, followed by Shooter and Role-Playing.
+   - Observation: Action and Sports genres dominate total global sales, followed by Shooter and Role-Playing.
 
-Conclusion: These genres are the most profitable globally and should be prioritized for development and marketing.
+   - Conclusion: These genres are the most profitable globally and should be prioritized for development and marketing.
 
 
 2. How have sales trends evolved across different years?
